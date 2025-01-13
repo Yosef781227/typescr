@@ -4,12 +4,14 @@
   "description": "A simple TypeScript web app using Express.",
   "main": "index.html",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/server.js",
-    "dev": "tsc --watch"
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && tsc --watch"
   },
   "dependencies": {
-    "express": "^4.18.2"
+    "dotenv": "^8.2.0",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/express": "^5.0.0",
